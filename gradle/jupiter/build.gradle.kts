@@ -1,6 +1,6 @@
 plugins {
     id("java")
-    id("com.github.nagyesta.abort-mission-gradle-plugin") version "5.2.98"
+    id("com.github.nagyesta.abort-mission-gradle-plugin") version "5.2.106"
 }
 
 group = "com.github.nagyesta.abort-mission.examples"
@@ -23,7 +23,7 @@ dependencies {
     implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
     // HINT: Add Booster to integrate Abort-Mission
-    testImplementation("com.github.nagyesta.abort-mission.boosters:abort.booster-junit-jupiter:7.1.161")
+    testImplementation("com.github.nagyesta.abort-mission.boosters:abort.booster-junit-jupiter:7.1.185")
 }
 
 // HINT: Configure Abort-Mission plugin
