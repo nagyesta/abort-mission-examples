@@ -18,11 +18,11 @@ dependencies {
     implementation("com.github.admlvntv:WeatherAPIcomLibrary:0.1.0") {
         exclude("com.google.guava", "guava")
     }
-    implementation("com.fasterxml.jackson.core:jackson-core:2.23.0")
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
+    implementation("com.fasterxml.jackson.core:jackson-core:2.23.1")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
     testImplementation("junit:junit:4.13.2")
     // HINT: Add Booster to integrate Abort-Mission
-    testImplementation("com.github.nagyesta.abort-mission.boosters:abort.booster-junit4:7.1.161")
+    testImplementation("com.github.nagyesta.abort-mission.boosters:abort.booster-junit4:7.1.185")
 }
 
 tasks.test {

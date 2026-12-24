@@ -1,6 +1,6 @@
 plugins {
     id("java")
-    id("com.github.nagyesta.abort-mission-gradle-plugin") version "5.2.98"
+    id("com.github.nagyesta.abort-mission-gradle-plugin") version "5.2.106"
 }
 
 group = "com.github.nagyesta.abort-mission.examples"
@@ -19,15 +19,15 @@ dependencies {
     implementation("com.github.admlvntv:WeatherAPIcomLibrary:0.1.0") {
         exclude("com.google.guava", "guava")
     }
-    implementation("com.fasterxml.jackson.core:jackson-core:2.23.0")
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
+    implementation("com.fasterxml.jackson.core:jackson-core:2.23.1")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
     testImplementation("io.cucumber:cucumber-picocontainer:8.1.0")
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
-    testImplementation("org.junit.vintage:junit-vintage-engine:6.1.3")
+    testImplementation("org.junit.platform:junit-platform-suite:6.1.3")
     testImplementation("org.junit.platform:junit-platform-engine:6.1.3")
     testImplementation("org.junit.platform:junit-platform-launcher:6.1.3")
     // HINT: Add Booster to integrate Abort-Mission
-    testImplementation("com.github.nagyesta.abort-mission.boosters:abort.booster-cucumber-jvm:7.1.161")
+    testImplementation("com.github.nagyesta.abort-mission.boosters:abort.booster-cucumber-jvm:7.1.185")
 }
 
 // HINT: Configure Abort-Mission plugin
