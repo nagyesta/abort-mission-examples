@@ -1,16 +1,20 @@
 package com.github.nagyesta.abortmission.examples;
 
-import io.cucumber.junit.Cucumber;
-import io.cucumber.junit.CucumberOptions;
-import io.cucumber.picocontainer.PicoFactory;
-import org.junit.runner.RunWith;
+import org.junit.platform.suite.api.ConfigurationParameter;
+import org.junit.platform.suite.api.IncludeEngines;
+import org.junit.platform.suite.api.SelectClasspathResource;
+import org.junit.platform.suite.api.Suite;
 
-@RunWith(Cucumber.class)
+import static io.cucumber.core.options.Constants.OBJECT_FACTORY_PROPERTY_NAME;
+import static io.cucumber.core.options.Constants.PLUGIN_PROPERTY_NAME;
+
 // HINT: AbortMissionHook is picked up automatically as it is in the same package
-@CucumberOptions(features = "classpath:/features",
-        // HINT: Add plugin for reporting
-        plugin = "com.github.nagyesta.abortmission.booster.cucumber.AbortMissionPlugin",
-        objectFactory = PicoFactory.class)
+@Suite
+@IncludeEngines("cucumber")
+@SelectClasspathResource("features/weather-repository.feature")
+// HINT: Add plugin for reporting
+@ConfigurationParameter(key = PLUGIN_PROPERTY_NAME, value = "com.github.nagyesta.abortmission.booster.cucumber.AbortMissionPlugin")
+@ConfigurationParameter(key = OBJECT_FACTORY_PROPERTY_NAME, value = "io.cucumber.picocontainer.PicoFactory")
 public class RunTest {
 
 }
