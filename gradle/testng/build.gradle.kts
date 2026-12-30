@@ -21,7 +21,7 @@ dependencies {
     }
     implementation("com.fasterxml.jackson.core:jackson-core:2.23.1")
     implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
-    testImplementation("org.testng:testng:7.12.0")
+    testImplementation("org.testng:testng:7.13.0")
     // HINT: Add Booster to integrate Abort-Mission
     testImplementation("com.github.nagyesta.abort-mission.boosters:abort.booster-testng:7.1.185")
 }
